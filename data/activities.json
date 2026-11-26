@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "AI Workshop",
+        "category": "Academic",
+        "date": "2026-11-10",
+        "description": "Introduction to Artificial Intelligence",
+        "status": "Completed"
+    },
+    {
+        "id": 2,
+        "title": "University Sports Day",
+        "category": "Sports",
+        "date": "2026-11-18",
+        "description": "Annual university sports event",
+        "status": "Pending"
+    },
+    {
+        "id": 3,
+        "title": "Community Clean-up",
+        "category": "Volunteer",
+        "date": "2026-11-22",
+        "description": "Community environmental activity",
+        "status": "Pending"
+    },
+    {
+        "id": 4,
+        "title": "In This Town",
+        "category": "Cultural",
+        "date": "2026-11-30",
+        "description": "In This Town Everyone Have To Make Their Own Activity Management Website",
+        "status": "Pending"
+    },
+    {
+        "id": 5,
+        "title": "december holiday",
+        "category": "Academic",
+        "date": "2026-12-25",
+        "description": "1225 dess",
+        "status": "Completed"
+    }
+]

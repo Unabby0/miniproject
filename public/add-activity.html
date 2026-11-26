@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Activity | Student Activity Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar">
+        <a class="brand" href="index.html"><span class="brand-mark">SA</span><span>Student Activity<br>Management</span></a>
+        <p class="sidebar-label">MAIN MENU</p>
+        <nav class="sidebar-nav" aria-label="Main navigation">
+            <a class="nav-link" href="index.html">▦ Dashboard</a>
+            <a class="nav-link" href="activities.html">▤ Activities</a>
+            <a class="nav-link active" href="add-activity.html" aria-current="page">＋ Add Activity</a>
+        </nav>
+        <div class="sidebar-note"><strong>Workshop Project</strong><span>HTML + CSS prototype</span></div>
+    </aside>
+    <main class="main-content">
+        <header class="topbar"><div><p class="eyebrow">STUDENT PORTAL</p><p class="topbar-title">Student Activity Management System</p></div><div class="user-chip"><span class="avatar">ST</span> Student</div></header>
+        <section class="page-content">
+            <div class="page-header"><div><p class="eyebrow">RECORD MANAGEMENT</p><h1>Add Activity</h1><p class="muted">Enter the information for a new student activity.</p></div></div>
+            <section class="panel form-panel">
+                <div class="panel-header"><div><h2>Activity Information</h2><p class="muted">Fields marked with * are required.</p></div></div>
+                <!-- Static HTML form. Workshop 3 will connect it to the PHP API using Fetch. -->
+                 <div id="formMessage" role="alert" hidden></div> <!--added-->
+                <form id="activityForm">
+                    <div class="form-grid">
+                        <div class="form-group form-span-2"><label for="title">Activity Name <span class="required">*</span></label><input type="text" id="title" name="title" placeholder="e.g. AI Workshop" required></div>
+                        <div class="form-group"><label for="category">Category <span class="required">*</span></label><select id="category" name="category" required><option value="">Select a category</option><option value="Academic">Academic</option><option value="Sports">Sports</option><option value="Volunteer">Volunteer</option><option value="Cultural">Cultural</option></select></div>
+                        <div class="form-group"><label for="date">Activity Date <span class="required">*</span></label><input type="date" id="date" name="date" required></div>
+                        <div class="form-group form-span-2"><label for="description">Description</label><textarea id="description" name="description" rows="4" placeholder="Provide a short description of the activity."></textarea></div>
+                        <div class="form-group"><label for="status">Status <span class="required">*</span></label><select id="status" name="status" required><option value="">Select a status</option><option value="Pending">Pending</option><option value="Completed">Completed</option></select></div>
+                    </div>
+                    <div class="form-actions"><a class="button button-secondary" href="activities.html">Cancel</a><button class="button button-primary" type="submit">Save Activity</button></div>
+                </form>
+            </section>
+            <p class="helper-text">This form is a front-end prototype. Saving records will be implemented in Workshop 3.</p>
+        </section>
+        <footer class="site-footer"><span>Student Activity Management System</span><span>Workshop 1–2: HTML &amp; CSS Prototype</span></footer>
+    </main>
+</div>
+<script src="js/app.js" defer></script>
+</body>
+</html>
