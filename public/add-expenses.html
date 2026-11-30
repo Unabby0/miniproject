@@ -22,26 +22,41 @@
         <header class="topbar"><div><p class="eyebrow">STUDENT PORTAL</p><p class="topbar-title">Expense Tracking System</p></div><div class="user-chip"><span class="avatar">ST</span> Student</div></header>
         <section class="page-content">
             <div class="page-header"><div><p class="eyebrow">RECORD MANAGEMENT</p><h1>Add Entry</h1><p class="muted">Enter the information for a new entry.</p></div></div>
-            <section class="panel form-panel">
-                <button class="button toggle-income-form">Income</button>
-                <button class="button toggle-expense-form">Expense</button>
-            </section>
+
             <section class="panel form-panel">
                 <div class="panel-header"><div><h2>Activity Information</h2><p class="muted">Fields marked with * are required.</p></div></div>
-                <!-- Static HTML form. Workshop 3 will connect it to the PHP API using Fetch. -->
-                <form action="#" method="post" class="income-form">
+                <section class="button-grid">
+                    <button class="button toggle-income-option button-income-selected">Income</button>
+                    <button class="button toggle-expense-option button-secondary">Expense</button>
+                </section>
+                <form action="#" method="post">
                     <div class="form-grid">
-                        <div class="form-group form-span-2"><label for="title">Descriptive Title <span class="required">*</span></label><input type="text" id="title" name="title" placeholder="e.g. Salary" required></div>
-                        <div class="form-group"><label for="category">Category <span class="required">*</span></label><select id="category" name="category" required><option value="">Select a category</option><option value="Academic">Salary</option><option value="Sports">Gifts</option><option value="Volunteer">Investment</option><option value="Cultural">Other</option></select></div>
+                        <div class="form-group form-span-2"><label for="title">Descriptive Title</label><input type="text" id="title" name="title" placeholder="e.g. Salary" required></div>
+                        <div class="form-group form-span-2"><label for="amount">Amount <span class="required">*</span></label><input type="text" id="amount" name="amount" placeholder="e.g. 2000" required></div>
+                        <div class="form-group"><label for="category">Category <span id="entry-span">(Income) </span><span class="required">*</span></label>
+                            <select id="category" name="category" required>
+                                <option id="default-option" value="">Select a category</option>
+
+                                <option class="income-option" value="Salary">Salary</option>
+                                <option class="income-option" value="Gifts">Gifts</option>
+                                <option class="income-option" value="Investment">Investment</option>
+
+                                <option class="expense-option" value="Food and Drinks" hidden disabled>Food and Drinks</option>
+                                <option class="expense-option" value="Travel" hidden disabled>Travel</option>
+                                <option class="expense-option" value="Dormitory" hidden disabled>Dormitory</option>
+                                
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
                         <div class="form-group"><label for="date">Date <span class="required">*</span></label><input type="date" id="date" name="date" required></div>
                     </div>
                     <div class="form-actions"><a class="button button-secondary" href="expenses.html">Cancel</a><button class="button button-primary" type="submit">Save Activity</button></div>
                 </form>
             </section>
-            <p class="helper-text">This form is a front-end prototype. Saving records will be implemented in Workshop 3.</p>
         </section>
         <footer class="site-footer"><span>Expense Tracking System</span><span>Workshop 1–2: HTML &amp; CSS Prototype</span></footer>
     </main>
 </div>
+<script src="js/form-type-toggle.js" defer></script>
 </body>
 </html>

@@ -3,6 +3,7 @@
 * { box-sizing: border-box; }
 :root {
     --primary: #2563eb; --primary-dark: #1d4ed8; --sidebar: #17243a;
+    --income-button: #12e354; --expense-button: #d84f1d;
     --text: #172033; --muted: #64748b; --background: #f4f7fb;
     --surface: #ffffff; --border: #e2e8f0; --radius: 12px;
 }
@@ -66,6 +67,10 @@ button, input, select, textarea { font: inherit; }
 .button-secondary { border-color: var(--border); color: #334155; background: #fff; }
 
 .button-secondary:hover { background: #f8fafc; }
+
+.button-income-selected { color: #fff; background: var(--income-button); }
+
+.button-expense-selected { color: #fff; background: var(--expense-button); }
 
 .stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-bottom: 24px; }
 
@@ -145,7 +150,14 @@ td { color: #475569; } .table-primary { color: var(--text); font-weight: 700; }
 
 .helper-text { margin: 14px 2px 0; color: var(--muted); font-size: 12px; }
 
-.form-panel { max-width: 850px; } .form-panel form { padding: 0 22px 22px; }
+.button-grid {
+    display: grid;
+    grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.form-panel { max-width: 850px; } .form-panel form { padding: 0 22px 22px; } .form-panel .button-grid { padding: 0 22px 22px; }
 
 .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 
