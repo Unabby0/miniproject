@@ -111,6 +111,38 @@ td { color: #475569; } .table-primary { color: var(--text); font-weight: 700; }
 
 .status-completed { color: #15803d; background: #dcfce7; } .status-pending { color: #b45309; background: #fef3c7; }
 
+.type {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    font-size: 36px;
+}
+
+.type-food {
+    color: #b45309;
+    background: #fef3c7;
+}
+
+.details-column {
+    display: inline-flex;
+    align-items: center;
+    grid-gap: 10px;
+}
+
+.details-amount {
+    color: red;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.details-title {
+    color: var(--text);
+    font-weight: 700;
+}
+
 .helper-text { margin: 14px 2px 0; color: var(--muted); font-size: 12px; }
 
 .form-panel { max-width: 850px; } .form-panel form { padding: 0 22px 22px; }
