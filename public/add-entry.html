@@ -13,8 +13,8 @@
         <p class="sidebar-label">MAIN MENU</p>
         <nav class="sidebar-nav" aria-label="Main navigation">
             <a class="nav-link" href="index.html" aria-current="page">▦ Dashboard</a>
-            <a class="nav-link" href="expenses.html">▤ Expenses</a>
-            <a class="nav-link active" href="add-expenses.html">＋ Add Expenses</a>
+            <a class="nav-link" href="entries.html">▤ Expenses</a>
+            <a class="nav-link active" href="add-entry.html">＋ Add Expenses</a>
         </nav>
         <div class="sidebar-note"><strong>Workshop Project</strong><span>HTML + CSS prototype</span></div>
     </aside>
@@ -24,14 +24,16 @@
             <div class="page-header"><div><p class="eyebrow">RECORD MANAGEMENT</p><h1>Add Entry</h1><p class="muted">Enter the information for a new entry.</p></div></div>
 
             <section class="panel form-panel">
-                <div class="panel-header"><div><h2>Activity Information</h2><p class="muted">Fields marked with * are required.</p></div></div>
+                <div class="panel-header"><div><h2>Entry Information</h2><p class="muted">Fields marked with * are required.</p></div></div>
                 <section class="button-grid">
                     <button class="button toggle-income-option button-income-selected">Income</button>
                     <button class="button toggle-expense-option button-secondary">Expense</button>
                 </section>
-                <form action="#" method="post">
+                <div id="formMessage" role="alert" hidden></div>
+                <form id="entryForm">
                     <div class="form-grid">
-                        <div class="form-group form-span-2"><label for="title">Descriptive Title</label><input type="text" id="title" name="title" placeholder="e.g. Salary" required></div>
+                        <select id="type" name="type" hidden><option value="income"></option><option value="expense"></option></select>
+                        <div class="form-group form-span-2"><label for="title">Descriptive Title</label><input type="text" id="title" name="title" placeholder="e.g. Salary"></div>
                         <div class="form-group form-span-2"><label for="amount">Amount <span class="required">*</span></label><input type="text" id="amount" name="amount" placeholder="e.g. 2000" required></div>
                         <div class="form-group"><label for="category">Category <span id="entry-span">(Income) </span><span class="required">*</span></label>
                             <select id="category" name="category" required>
@@ -50,7 +52,7 @@
                         </div>
                         <div class="form-group"><label for="date">Date <span class="required">*</span></label><input type="date" id="date" name="date" required></div>
                     </div>
-                    <div class="form-actions"><a class="button button-secondary" href="expenses.html">Cancel</a><button class="button button-primary" type="submit">Save Activity</button></div>
+                    <div class="form-actions"><a class="button button-secondary" href="entries.html">Cancel</a><button class="button button-primary" type="submit">Save Entry</button></div>
                 </form>
             </section>
         </section>
@@ -58,5 +60,6 @@
     </main>
 </div>
 <script src="js/form-type-toggle.js" defer></script>
+<script src="js/app.js" defer></script>
 </body>
 </html>
