@@ -56,6 +56,10 @@ if ($titleLength > 150) {
     ], 422);
 }
 
+if ($title === "") {
+    $title = $category;
+}
+
 if (!is_numeric($amountRaw) || (float) $amountRaw <= 0) {
     send_json([
         "success" => false,

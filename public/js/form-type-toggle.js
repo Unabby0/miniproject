@@ -15,8 +15,6 @@ function showOptions(activeOptions, inactiveOptions) {
         incomeButton.classList.replace('button-secondary', 'button-income-selected');
         expenseButton.classList.replace('button-expense-selected', 'button-secondary');
     } else if (activeOptions === expenseOptions) {
-        
-        
         expenseButton.classList.replace('button-secondary', 'button-expense-selected');
         incomeButton.classList.replace('button-income-selected', 'button-secondary');
     }
