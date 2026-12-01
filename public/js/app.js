@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 );
             }
  
-            alert("Entry created successfully!", formData.get("type"));
+            alert("Entry created successfully!");
             form.reset();
 
 

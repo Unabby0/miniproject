@@ -33,7 +33,6 @@ function showOptions(activeOptions, inactiveOptions) {
 
     // Reset selection to the first available option in the active group
     categorySelect.value = defaultOption.value;
-    alert(typeSelect.value)
 }
 
 
