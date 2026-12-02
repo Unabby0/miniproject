@@ -162,13 +162,13 @@ async function loadActivities() {
  
         if (result.data.length === 0) {
             const row = document.createElement("tr");
-            row.appendChild(createCell("No activities found."));
+            row.appendChild(createCell("No entries found."));
             tbody.appendChild(row);
         }
  
     } catch (error) {
         showMessage("entriesMessage",
-            "Unable to load activities: " + error.message);
+            "Unable to load entries: " + error.message);
     }
 }
 

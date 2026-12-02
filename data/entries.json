@@ -1,26 +1,3 @@
 [
-    {
-        "id": 1,
-        "type": "income",
-        "title": "Income",
-        "amount": 1000,
-        "category": "Gifts",
-        "date": "2026-12-02"
-    },
-    {
-        "id": 2,
-        "type": "expense",
-        "title": "Food and Drinks",
-        "amount": 50,
-        "category": "Food and Drinks",
-        "date": "2026-12-02"
-    },
-    {
-        "id": 3,
-        "type": "income",
-        "title": "Salary",
-        "amount": 4500,
-        "category": "Salary",
-        "date": "2026-12-15"
-    }
+
 ]
