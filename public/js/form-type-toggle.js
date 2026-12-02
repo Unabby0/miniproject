@@ -1,7 +1,9 @@
-const incomeButton = document.querySelector('.button.toggle-income-option');
-const expenseButton = document.querySelector('.button.toggle-expense-option');
+// Source - https://stackoverflow.com/a/15839451
+// Posted by Parthik Gosar, modified by community. See post 'Timeline' for change history
+// Retrieved 2026-12-02, License - CC BY-SA 3.0
 
-const typeSelect = document.getElementById('type');
+const incomeRadio = document.querySelector('.income-radio');
+const expenseRadio = document.querySelector('.expense-radio');
 
 const categorySelect = document.getElementById('category');
 const defaultOption = document.getElementById('default-option')
@@ -11,14 +13,6 @@ const expenseOptions = document.querySelectorAll('.expense-option');
 const entrySpan = document.getElementById('entry-span');
 
 function showOptions(activeOptions, inactiveOptions) {
-    if (activeOptions === incomeOptions) {
-        incomeButton.classList.replace('button-secondary', 'button-income-selected');
-        expenseButton.classList.replace('button-expense-selected', 'button-secondary');
-    } else if (activeOptions === expenseOptions) {
-        expenseButton.classList.replace('button-secondary', 'button-expense-selected');
-        incomeButton.classList.replace('button-income-selected', 'button-secondary');
-    }
-
     activeOptions.forEach(option => {
         option.hidden = false;
         option.disabled = false;    
@@ -33,20 +27,17 @@ function showOptions(activeOptions, inactiveOptions) {
     categorySelect.value = defaultOption.value;
 }
 
-
-function incomeButtonClickHandler() {
-    entrySpan.innerText = "(Income) ";
-    typeSelect.value = "income";
+function incomeRadioClickHandler() {
+    entrySpan.innerText = "(Income)" + " ";
     showOptions(incomeOptions, expenseOptions);
 }
 
-function expenseButtonClickHandler() {
-    entrySpan.innerText = "(Expense) ";
-    typeSelect.value = "expense";
+function expenseRadioClickHandler() {
+    entrySpan.innerText = "(Expense)" + " ";
     showOptions(expenseOptions, incomeOptions);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    incomeButton.addEventListener('click', incomeButtonClickHandler);
-    expenseButton.addEventListener('click', expenseButtonClickHandler);
+    incomeRadio.addEventListener('click', incomeRadioClickHandler)
+    expenseRadio.addEventListener('click', expenseRadioClickHandler);
 });

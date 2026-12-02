@@ -70,5 +70,61 @@
         "amount": 6546,
         "category": "Dormitory",
         "date": "2027-01-04"
+    },
+    {
+        "id": 10,
+        "type": "expense",
+        "title": "Travel",
+        "amount": 646,
+        "category": "Travel",
+        "date": "2026-12-24"
+    },
+    {
+        "id": 11,
+        "type": "income",
+        "title": "Food and Drinks",
+        "amount": 89789,
+        "category": "Food and Drinks",
+        "date": "2026-12-31"
+    },
+    {
+        "id": 12,
+        "type": "income",
+        "title": "Investment",
+        "amount": 2984,
+        "category": "Investment",
+        "date": "2026-12-31"
+    },
+    {
+        "id": 13,
+        "type": "income",
+        "title": "Gifts",
+        "amount": 82,
+        "category": "Gifts",
+        "date": "2026-12-24"
+    },
+    {
+        "id": 14,
+        "type": "expense",
+        "title": "Travel",
+        "amount": 9887,
+        "category": "Travel",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 15,
+        "type": "expense",
+        "title": "Dormitory",
+        "amount": 654,
+        "category": "Dormitory",
+        "date": "2027-01-29"
+    },
+    {
+        "id": 16,
+        "type": "expense",
+        "title": "Dormitory",
+        "amount": 564646546,
+        "category": "Dormitory",
+        "date": "2027-04-24"
     }
 ]
