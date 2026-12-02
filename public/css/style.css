@@ -128,7 +128,7 @@ button, input, select, textarea { font: inherit; }
 
 .button-expense-selected { color: #fff; background: var(--expense-button); }
 
-.stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-bottom: 24px; }
+.stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 24px; }
 
 .stat-card { min-width: 0; padding: 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: 0 2px 8px rgba(15,23,42,.04); }
 
@@ -138,7 +138,7 @@ button, input, select, textarea { font: inherit; }
 
 .stat-icon { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 9px; font-size: 17px; font-weight: 800; }
 
-.icon-blue { color: #065c27; background: #dbfedc; } .icon-green { color: #15803d; background: #dcfce7; } .icon-orange { color: #c2410c; background: #ffedd5; }
+.icon-blue { color: #06205c; background: #c7eef9; } .icon-green { color: #15803d; background: #dcfce7; } .icon-orange { color: #c2410c; background: #ffedd5; } .icon-teal { color: #0c7e6f; background: #d5fff8; }
 
 .stat-value { margin: 12px 0 0; color: var(--text); font-size: 30px; font-weight: 800; line-height: 1.2; }
 
