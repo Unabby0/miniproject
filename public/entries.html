@@ -22,19 +22,20 @@
         <header class="topbar"><div><p class="eyebrow">STUDENT PORTAL</p><p class="topbar-title">Expense Tracking System</p></div><div class="user-chip"><span class="avatar">ST</span> Student</div></header>
         <section class="page-content">
             <div class="page-header"><div><p class="eyebrow">RECORD MANAGEMENT</p><h1>Activities</h1><p class="muted">Browse the activities recorded in the system.</p></div><a class="button button-primary" href="add-entry.html">＋ Add Activity</a></div>
+            <div id="entriesMessage" role="alert" hidden></div>
             <section class="panel">
                 <div class="panel-header"><div><h2>Activity List</h2><p class="muted">Sample records for the HTML and CSS workshops.</p></div><span class="record-count">3 sample records</span></div>
-                <div class="table-wrapper"><table><thead><tr><th scope="col">Activity Name</th><th scope="col">Category</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead>
-                    <tbody>
-                        <tr><td class="table-primary">AI Workshop</td><td>Academic</td><td>2026-11-10</td><td><span class="status status-completed">Completed</span></td></tr>
-                        <tr><td class="table-primary">University Sports Day</td><td>Sports</td><td>2026-11-18</td><td><span class="status status-pending">Pending</span></td></tr>
-                        <tr><td class="table-primary">Community Clean-up</td><td>Volunteer</td><td>2026-11-22</td><td><span class="status status-pending">Pending</span></td></tr>
+                <div class="table-wrapper"><table><thead><tr><th scope="col">Details</th><th scope="col">Date</th></tr></thead>
+                    <tbody id="entriesTableBody">
+                        <tr>
+                            <td colspan="4">Loading entries...</td>
+                        </tr>
                     </tbody></table></div>
             </section>
-            <p class="helper-text">Note: These are static sample records. In Workshop 3, PHP will provide activity data through an API.</p>
         </section>
         <footer class="site-footer"><span>Expense Tracking System</span><span>Workshop 1–2: HTML &amp; CSS Prototype</span></footer>
     </main>
 </div>
+<script src="js/app.js" defer></script>
 </body>
 </html>

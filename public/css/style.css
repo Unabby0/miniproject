@@ -126,10 +126,41 @@ td { color: #475569; } .table-primary { color: var(--text); font-weight: 700; }
     font-size: 36px;
 }
 
+.type-salary {
+    color: #158f52;
+    background: #acf1c2;
+}
+
+.type-gifts {
+    color: #522ab7;
+    background: #d9c1f8;
+}
+
+.type-investment {
+    color: #171ea5;
+    background: #b4c8f4;
+}
+
 .type-food {
     color: #b45309;
     background: #fef3c7;
 }
+
+.type-travel {
+    color: #b40909;
+    background: #fec7c7;
+}
+
+.type-dormitory {
+    color: #a31666;
+    background: #fcdcf0;
+}
+
+.type-other {
+    color: #4a4f4c;
+    background: #ddeae2;
+}
+
 
 .details-column {
     display: inline-flex;
@@ -137,7 +168,13 @@ td { color: #475569; } .table-primary { color: var(--text); font-weight: 700; }
     grid-gap: 10px;
 }
 
-.details-amount {
+.details-amount-income {
+    color: green;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.details-amount-expense {
     color: red;
     font-size: 18px;
     font-weight: bolder;
