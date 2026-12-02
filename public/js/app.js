@@ -89,13 +89,55 @@ function createEntryRow(entry) {
     dateCell.innerText = entry.date;
     row.appendChild(dateCell);
 
-    // [for category icons]
-    // statusBadge.className =
-    //     entry.status === "Completed"
-    //         ? "status status-completed"
-    //         : "status status-pending";
-
     return row;
+}
+
+async function loadDashboard() {
+    try {
+        const response = await fetch(SUMMARY_API);
+        if (!response.ok) throw new Error("Unable to load summary API");
+ 
+        const result = await response.json();
+        if (!result.success) throw new Error(result.message);
+ 
+        const data = result.data;
+        document.getElementById("totalEntries").textContent = data.totalCount;
+        document.getElementById("totalIncome").textContent = data.totalIncome;
+        document.getElementById("totalExpense").textContent = data.totalExpense;
+        document.getElementById("balance").textContent = data.balance;
+ 
+    } catch (error) {
+        showMessage("dashboardMessage",
+            "Unable to load dashboard data: " + error.message);
+    }
+}
+
+async function loadRecentActivities() {
+    try {
+        const response = await fetch(ENTRIES_API);
+        if (!response.ok) throw new Error("Unable to load entries API");
+ 
+        const result = await response.json();
+        if (!result.success) throw new Error(result.message);
+ 
+        const tbody = document.getElementById("recentEntries");
+        if (!tbody) return;
+ 
+        tbody.replaceChildren();
+ 
+        result.data.slice(0, 5).forEach(activity => {
+            tbody.appendChild(createEntryRow(activity));
+        });
+ 
+        if (result.data.length === 0) {
+            const row = document.createElement("tr");
+            row.appendChild(createCell("No entries found."));
+            tbody.appendChild(row);
+            } 
+    } catch (error) {
+        showMessage("dashboardMessage",
+            "Unable to load recent entries: " + error.message);
+    }
 }
 
 async function loadActivities() {
@@ -130,22 +172,11 @@ async function loadActivities() {
     }
 }
 
-// <tr>
-//     <td class="details-column">
-//         <span class="type type-food">🍽</span>
-//         <p>
-//             <span class="details-amount">-55.00</span><br>
-//             <span class="details-title">Curry Rice</span>
-//         </p>
-//     </td>
-//     <td>2026-11-10</td>
-// </tr>
-
 document.addEventListener("DOMContentLoaded", () => {
-    // if (document.getElementById("totalActivities")) {
-    //     loadDashboard();
-    //     loadRecentActivities();
-    // }
+    if (document.getElementById("totalEntries")) {
+        loadDashboard();
+        loadRecentActivities();
+    }
  
     if (document.getElementById("entriesTableBody")) {
         loadActivities();
@@ -193,7 +224,7 @@ document.addEventListener("DOMContentLoaded", () => {
             form.reset();
 
 
-            // window.location.href = "entries.html";
+            window.location.href = "entries.html";
         } catch (error) {
             message.textContent = "Error: " + error.message;
             message.hidden = false;

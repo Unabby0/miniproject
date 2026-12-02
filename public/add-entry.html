@@ -13,8 +13,8 @@
         <p class="sidebar-label">MAIN MENU</p>
         <nav class="sidebar-nav" aria-label="Main navigation">
             <a class="nav-link" href="index.html" aria-current="page">▦ Dashboard</a>
-            <a class="nav-link" href="entries.html">▤ Expenses</a>
-            <a class="nav-link active" href="add-entry.html">＋ Add Expenses</a>
+            <a class="nav-link" href="entries.html">▤ Entries</a>
+            <a class="nav-link active" href="add-entry.html">＋ Add Entry</a>
         </nav>
         <div class="sidebar-note"><strong>Workshop Project</strong><span>HTML + CSS prototype</span></div>
     </aside>
@@ -40,9 +40,9 @@
                             <select id="category" name="category" required>
                                 <option id="default-option" value="">Select a category</option>
 
-                                <option class="income-option" value="Salary">Salary</option>
-                                <option class="income-option" value="Gifts">Gifts</option>
-                                <option class="income-option" value="Investment">Investment</option>
+                                <option class="income-option" value="Salary" hidden disabled>Salary</option>
+                                <option class="income-option" value="Gifts" hidden disabled>Gifts</option>
+                                <option class="income-option" value="Investment" hidden disabled>Investment</option>
 
                                 <option class="expense-option" value="Food and Drinks" hidden disabled>Food and Drinks</option>
                                 <option class="expense-option" value="Travel" hidden disabled>Travel</option>
