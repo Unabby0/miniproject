@@ -285,4 +285,5 @@ td { color: #475569; } .table-primary { color: var(--text); font-weight: 700; }
 
 @media (max-width: 520px) {
     .topbar-title { max-width: 210px; font-size: 12px; } .form-grid { grid-template-columns: 1fr; }
-    .form-span-2 { grid-column: auto; } .panel-header { align-items: flex-start; flex-direction: column;
+    .form-span-2 { grid-column: auto; } .panel-header { align-items: flex-start; flex-direction: column; }
+}
